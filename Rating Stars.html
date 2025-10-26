@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  </head>
+<body>  
+    <center>
+        <h3>Rate this course</h3>
+        <button onclick="rate(1)">1 Stars</button>
+        <button onclick="rate(2)">2 stars</button>
+        <button onclick="rate(3)">3 stars</button>
+        <p id="rating"></p>
+    </center>   
+    <script>
+        function rate(stars) {
+        document.getElementById("rating").innerHTML =
+            "You gave " + stars + " star(s)! ";
+        }
+    </script>
+</body>
+</html>
